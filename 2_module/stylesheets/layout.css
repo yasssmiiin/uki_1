@@ -1,0 +1,274 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Manrope", Arial, Helvetica, sans-serif;
+  color: #161616;
+  background-color: #f4f4f4;
+  line-height: 1.5;
+  font-size: 1rem;
+  overflow-x: hidden;
+}
+a {
+  color: inherit;
+}
+section {
+  position: relative;
+  margin: 4rem auto;
+  width: 90%;
+}
+main {
+  width: 100%;
+  margin: 0 auto;
+}
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  background-color: rgba(244, 244, 244, 0.9);
+  border-bottom: 1px solid #e2e2e2;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+.logo:hover .logo_mark {
+  border-radius: 100%;
+  transform: rotate(45deg);
+  background-color: mediumvioletred;
+}
+.logo_mark {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: navy;
+  border-radius: 0.25rem;
+  transition:
+    transform 0.8s ease-out,
+    border-radius 0.4s ease-out,
+    background-color 0.6s ease-out;
+}
+.logo_text {
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+.menu {
+  display: flex;
+  gap: 0.8rem;
+}
+.menu_link {
+  text-decoration: none;
+}
+.menu_link:hover {
+  text-decoration: underline;
+}
+
+/* секция hero */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4rem;
+}
+.hero_eyebrow {
+  font-weight: 600;
+  background-color: navy;
+  color: white;
+  width: fit-content;
+  padding: 0.6rem 1rem;
+  border-radius: 4rem;
+}
+.hero_title {
+  font-weight: 800;
+  font-size: 9vw;
+  text-transform: uppercase;
+  display: flex;
+  gap: 0.4rem;
+}
+.section_lead {
+  max-width: 80%;
+  font-size: clamp (20px, 3vw, 34px);
+}
+.section_title {
+  font-size: clamp (26px, 4vw, 42px);
+  font-weight: 600;
+}
+.timing {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 4rem;
+}
+.timing_label {
+  width: fit-content;
+}
+.timing_row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.timing_track {
+  width: 80%;
+  padding: 0.5rem;
+  background-color: white;
+  border-radius: 4rem;
+  display: flex;
+  align-items: center;
+  container-type: inline-size;
+}
+.timing_ball {
+  display: inline-block;
+  width: 1.6rem;
+  height: 1.6rem;
+  background-color: navy;
+  border-radius: 100%;
+}
+
+/* бегущие строки */
+.marquee {
+  overflow-x: hidden;
+}
+.marquee_row {
+  background-color: navy;
+  color: white;
+  padding: 1.5rem 0;
+  font-size: 1.74vw;
+  width: 200%;
+  margin: 2rem 0;
+}
+.marquee_row span {
+  transition: color 1.6s ease-out;
+}
+.marquee_row span:hover {
+  color: gold;
+  transition: color 0.6s ease-out;
+}
+
+/* плитки */
+.tile {
+  width: 7.5vw;
+  height: 7.5vw;
+  display: inline-block;
+  background-color: navy;
+  border-radius: 5px;
+  transition:
+    opacity 6s ease-out,
+    border-radius 5s ease-out;
+  transform: 0.9s ease-out;
+  position: relative;
+}
+
+.tile:hover {
+  border-radius: 100%;
+  opacity: 0.2;
+  transform: rotate(90deg);
+  transition:
+    opacity 1s ease,
+    border-radius 0.3s ease,
+    transform 2s ease-out;
+}
+.tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-top: 4rem;
+}
+.tile.accent::after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: gold;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  border-radius: 100%;
+  opacity: 0;
+}
+.tile.accent:hover::after {
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+
+/* спрайты */
+.sprites {
+  margin-top: 4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.sprite {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  flex: 1 1 15rem;
+  background-color: white;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+.sprite_title {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+.sprite_media {
+  background-color: #010101;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: center;
+  min-height: 10rem;
+  align-items: center;
+}
+.crystal {
+  width: 14rem;
+  height: 10.5rem;
+  background-image: url("../images/crystal.jpg");
+  background-size: 100% 1200%;
+}
+.blast {
+  width: 10rem;
+  height: 10rem;
+  background-image: url("../images/blast-151.png");
+  background-size: 800% 400%;
+}
+.emoji,
+.emoji_eyes,
+.emoji_mouth {
+  background-image: url("../images/emoji-160.png");
+  background-size: 700% 100%;
+}
+.emoji {
+  width: 5rem;
+  height: 5rem;
+  position: relative;
+  transition: transform 1s ease-out;
+}
+.emoji:hover {
+  transform: rotate(360deg);
+}
+.emoji_eyes,
+.emoji_mouth {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.mario {
+  margin: 4rem 0;
+  width: 68px;
+  height: 68px;
+  background-image: url("../images/mario-walk-n-jump-68.png");
+}

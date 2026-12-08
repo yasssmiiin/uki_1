@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS-анимации и адаптивы</title>
+    <link rel="stylesheet" href="stylesheets/style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#top" class="logo">
+        <span class="logo_mark"></span>
+        <span class="logo_text">css</span>
+      </a>
+
+      <nav class="menu">
+        <a href="" class="menu_link">тайминги</a>
+        <a href="" class="menu_link">строки</a>
+        <a href="" class="menu_link">спрайты</a>
+        <a href="" class="menu_link">плитки</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <p class="hero_eyebrow">учебный проект / 2 модуль</p>
+        <h1 class="hero_title">
+          <span class="hero_letter">а</span>
+          <span class="hero_letter">н</span>
+          <span class="hero_letter">и</span>
+          <span class="hero_letter">м</span>
+          <span class="hero_letter">а</span>
+          <span class="hero_letter">ц</span>
+          <span class="hero_letter">и</span>
+          <span class="hero_letter">я</span>
+        </h1>
+        <p class="section_lead">
+          Изучаем css-анимации и адаптивы: как работают transition, @keyframes,
+          @media, flexbox, тайминг-функции и покадровые анимации без
+          использования javascript
+        </p>
+      </section>
+
+      <section id="timing">
+        <h2 class="section_title">Тайминг-функции</h2>
+        <p class="section_lead">
+          Шесть шариков проходят одно и тоже расстояние за одно и то же время,
+          но анимация отличается благодаря свойству timing-function
+        </p>
+
+        <div class="timing">
+          <div class="timing_row">
+            <p class="timing_label">linear</p>
+            <div class="timing_track">
+              <span class="timing_item linear"></span>
+              <span class="timing_ball"></span>
+            </div>
+          </div>
+
+          <div class="timing_row">
+            <p class="timing_label">ease</p>
+            <div class="timing_track">
+              <span class="timing_item ease"></span>
+              <span class="timing_ball"></span>
+            </div>
+          </div>
+
+          <div class="timing_row">
+            <p class="timing_label">ease-in</p>
+            <div class="timing_track">
+              <span class="timing_item ease-in"></span>
+              <span class="timing_ball"></span>
+            </div>
+          </div>
+
+          <div class="timing_row">
+            <p class="timing_label">ease-out</p>
+            <div class="timing_track">
+              <span class="timing_item ease-out"></span>
+              <span class="timing_ball"></span>
+            </div>
+          </div>
+
+          <div class="timing_row">
+            <p class="timing_label">ease-in-out</p>
+            <div class="timing_track">
+              <span class="timing_item ease-in-out"></span>
+              <span class="timing_ball"></span>
+            </div>
+          </div>
+
+          <div class="timing_row">
+            <p class="timing_label">steps</p>
+            <div class="timing_track">
+              <span class="timing_item steps"></span>
+              <span class="timing_ball"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="marquee">
+        <h2 class="section_title">Бегущие строки</h2>
+        <p class="section_lead">
+          Для эффекта бесшовной анимации контент — неважно, текст или
+          изображение, — дублируется дважды. Можно запускать или останавливать
+          бегущую строку по навеедению курсора, а также выделять внутри
+          отдельные теги
+        </p>
+      </section>
+
+      <!-- вытащили div из предыдущей секции, чтобы края строк прилегали к экрану -->
+      <div class="marquee">
+        <p class="marquee_row">
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+        </p>
+        <p class="marquee_row marquee_row--reverse">
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+          <span>управление</span>
+          <span>в</span>
+          <span>креативных</span>
+          <span>индустриях</span>
+          <span>✦</span>
+        </p>
+      </div>
+
+      <section id="tiles">
+        <h2 class="section_title">Разница в transition</h2>
+        <p class="section_lead">
+          За счёт разницы во времени в свойстве transition у элементов будет
+          достигнут эффект "следа" за курсором
+        </p>
+
+        <div class="tiles">
+          <span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile accent"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span>
+        </div>
+      </section>
+
+      <section id="sprites">
+        <h2 class="section_title">Покадровая анимация</h2>
+        <p class="section_lead">
+          Покадровая или спрайтовая анимация — это технология, в которой
+          используется одно изображение (спрайт) с множеством кадров, которое мы
+          будем двигать при помощи css
+        </p>
+
+        <div class="sprites">
+          <div class="sprite">
+            <div class="sprite_media">
+              <div class="crystal"></div>
+            </div>
+            <h3 class="sprite_title">Кристалл</h3>
+            <p class="sprite_text">
+              12 кадров по вертикали. Анимация проигрывается от первого кадра до
+              последнего и в обратную сторону.
+            </p>
+          </div>
+
+          <div class="sprite">
+            <div class="sprite_media">
+              <div class="blast"></div>
+            </div>
+            <h3 class="sprite_title">Взрыв</h3>
+            <p class="sprite_text">
+              32 кадра в сетке 8х4. Бесшовная анимация работает по наведению
+              курсора.
+            </p>
+          </div>
+
+          <div class="sprite">
+            <div class="sprite_media">
+              <div class="emoji">
+                <span class="emoji_eyes"></span>
+                <span class="emoji_mouth"></span>
+              </div>
+              <div class="emoji">
+                <span class="emoji_eyes"></span>
+                <span class="emoji_mouth"></span>
+              </div>
+              <div class="emoji">
+                <span class="emoji_eyes"></span>
+                <span class="emoji_mouth"></span>
+              </div>
+            </div>
+            <h3 class="sprite_title">Смайлики</h3>
+            <p class="sprite_text">
+              Лицо, глаза и рот — три слоя в одном спрайте. Проигрывается в
+              разные стороны.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="mario"></div>
+    </main>
+  </body>
+</html>
